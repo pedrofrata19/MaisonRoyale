@@ -112,4 +112,8 @@ Novos cadastros pela tela criam usuários com perfil `cliente`.
 
 *Sistema de Reservas de Quartos de Hotel*
 
+*Site rodando*
+
+https://maisonroyale.infinityfreeapp.com/
+
 </div>
