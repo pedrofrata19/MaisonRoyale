@@ -5,8 +5,6 @@ session_start();
 
 require_once __DIR__ . "/config/database.php";
 
-
-
 function e($valor)
 {
     return htmlspecialchars((string) $valor, ENT_QUOTES, "UTF-8");
